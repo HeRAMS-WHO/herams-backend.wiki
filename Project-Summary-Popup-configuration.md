@@ -1,0 +1,1 @@
+"typecount": must be an object with as keys the type and as value the count: { "A1": 13, "A2": 132} - will generate (overwrite) the pie of % of HFs per type
