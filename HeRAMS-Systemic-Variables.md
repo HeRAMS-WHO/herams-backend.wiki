@@ -1,4 +1,4 @@
-Mapping of systemic variables (ls variables/question or answer codes that are needed/expected by HeRAMS)
+Variables in ls that are expected in herams in all surveys:
 
 1. HF Type: **MoSD3**/ implemented
 2. HF name: **MoSD2** / implemented
